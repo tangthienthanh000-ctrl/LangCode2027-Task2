@@ -1,0 +1,9 @@
+*.csv
+*.npy
+*.npz
+*.zip
+*.pt
+*.bin
+*.safetensors
+__pycache__/
+.ipynb_checkpoints/
